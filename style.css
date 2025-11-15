@@ -1,0 +1,249 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background-color: #00BFB3; /* Fallback color */
+}
+
+.main-container {
+    background: linear-gradient(180deg, #873aeb 0%, #4B6DFF 50%, #00BFB3 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 150px; /* Space for decorations */
+    box-sizing: border-box;
+}
+
+.main-nav {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 30px;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+.nav-buttons .btn {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px; /* Square shape */
+    cursor: pointer;
+    margin-left: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.nav-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-login {
+    background-color: white;
+    color: black;
+}
+
+.btn-signup {
+    background-color: #6f42c1;
+    color: white;
+}
+
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.hero-content {
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 5;
+    margin-top: -50px;
+}
+
+.hero-content h1 {
+    margin: 0;
+    line-height: 1.1;
+}
+
+.heading-main {
+    display: block;
+    font-size: 110px;
+    font-weight: 400;
+    color: white;
+    font-family: sans-serif;
+}
+
+.heading-sub {
+    display: block;
+    font-size: 130px;
+    font-weight: 400;
+    color: white;
+    font-family: sans-serif;
+}
+
+.hero-content p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #E8F0FF;
+    line-height: 1.5;
+    max-width: 620px;
+    margin: 25px 0 35px;
+}
+
+.hero-buttons .btn {
+    border: none;
+    padding: 18px 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0 12px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn-free {
+    background-color: white;
+    color: black;
+}
+
+.btn-explore {
+    background: linear-gradient(to right, #2F4F4F, #1C1C1C);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.decoration-container {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    height: 200px;
+    z-index: 1;
+}
+
+.deco-item {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.deco-item span {
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.item-a {
+    width: 90px;
+    height: 90px;
+    bottom: 20px;
+    left: 0px;
+    transform: rotate(-15deg);
+}
+
+.item-t {
+    width: 90px;
+    height: 90px;
+    bottom: 60px;
+    left: 180px;
+    transform: rotate(8deg);
+}
+
+.item-cap {
+    width: 110px;
+    height: 110px;
+    bottom: 10px;
+    right: 0px;
+    font-size: 5rem;
+    transform: rotate(15deg);
+    color: #6f42c1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .nav-links, .nav-buttons {
+        display: none;
+    }
+    .hamburger-menu {
+        display: block;
+    }
+    .heading-main { font-size: 70px; }
+    .heading-sub { font-size: 80px; }
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        margin-top: 0;
+    }
+    .heading-main { font-size: 50px; }
+    .heading-sub { font-size: 60px; }
+    .hero-content p {
+        font-size: 18px;
+    }
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        width: 80%;
+    }
+    .hero-buttons .btn {
+        margin: 10px 0;
+        width: 100%;
+    }
+    .decoration-container {
+        display: none; /* Hide decorations on small screens for clarity */
+    }
+}
